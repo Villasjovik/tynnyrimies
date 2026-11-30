@@ -1,0 +1,12 @@
+{
+  "svgPath": "tynnyrimies.svg",
+  "svgFilename": "tynnyrimies.svg",
+  "brandColor": "#a24d23",
+  "tone": "neutral",
+  "exposure": 0.5,
+  "motion": "float-spin",
+  "useSvgColor": true,
+  "layerGap": 4,
+  "rotateSpeed": 0.3,
+  "source": "https://tynnyrimies.fi/wp-content/uploads/2020/02/Tynnyrimies-logo.jpg"
+}
